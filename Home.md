@@ -10,3 +10,7 @@ If you would like to see it in action, let's see [**ViewController**](https://gi
 
 yeah, the flex-box api is prefixed with _ to indicate it should not be there.
 
+Inspiration:
+
+1. SwiftUI
+2. https://github.com/facebook/litho

@@ -6,7 +6,7 @@ If you have something to ask, please feel free to reach me at muiz.idn@gmail.com
 
 I am still working in this repository. Have a look at issues, and branches 🙂
 
-If you would like to see it in action, let's see [**ViewController**](https://github.com/muizidn/FastUI/blob/master/ExampleApp/ViewController.swift) in **ExampleApp**
+If you would like to see it in action, let's see [**ViewController**](https://github.com/muizidn/FastUI/blob/master/App/FastUIApp/ViewController.swift) in **ExampleApp**
 
 yeah, the flex-box api is prefixed with _ to indicate it should not be there.
 

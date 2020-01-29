@@ -6,7 +6,11 @@ If you have something to ask, please feel free to reach me at muiz.idn@gmail.com
 
 I am still working in this repository. Have a look at issues, and branches 🙂
 
-If you would like to see it in action, let's see [**ViewController**](https://github.com/muizidn/FastUI/blob/master/App/FastUIApp/ViewController.swift) in **ExampleApp**
+If you would like to see it in action, let's see [**ContentView**](https://github.com/muizidn/FastUI/blob/master/App/FastUIApp/ContentView.swift) in **FastUIApp**
+
+You can play there
+
+And you can always check if it has the same interface with [**ContentView**](https://github.com/muizidn/FastUI/blob/master/App/SwiftUIApp/ContentView.swift) in **SwiftUIApp**
 
 yeah, the flex-box api is prefixed with _ to indicate it should not be there.
 

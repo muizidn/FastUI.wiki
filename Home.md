@@ -10,7 +10,7 @@ If you would like to see it in action, let's see [**ContentView**](https://githu
 
 You can play there
 
-And you can always check if it has the same interface with [**ContentView**](https://github.com/muizidn/FastUI/blob/master/App/SwiftUIApp/ContentView.swift) in **SwiftUIApp**
+And you can always check if it has the same interface with [**ContentView**](https://github.com/muizidn/FastUI/blob/master/App/SwiftUIApp/SwiftUIView.swift) in **SwiftUIApp**
 
 yeah, the flex-box api is prefixed with _ to indicate it should not be there.
 
